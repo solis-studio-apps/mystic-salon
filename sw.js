@@ -1,5 +1,5 @@
 /* 미스틱 살롱 service worker: network first, cache fallback (offline ready) */
-const CACHE_NAME = "mystic-salon-v1";
+const CACHE_NAME = "mystic-salon-v2";
 const PRECACHE_URLS = [
   "./",
   "./index.html",
